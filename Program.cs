@@ -89,5 +89,29 @@ public class PostFixExpression
         return c == '+' || c == '-' || c == '*' || c == '/' || c == '^';
     }
 
-    // Convert(), Evaluate(), ToString() etc will go below this obviously
+    public void Convert()
+    {
+
+        var output = new List<object>(); // Initilize output list, since I need to return it later
+        var opStack = new Stack<char>();
+
+        foreach (var token in L)
+        {
+            if (token is int n)
+            {
+                output.Add(n); // Verify the token is a number (integer) add it into 'output'
+                continue;
+            }
+
+
+            // Need logic here for when its a char (op or parenthesis) because I already handled the int case.
+            char cT = (char)token;
+
+            // In theory now I can set if and else conditional statements to handle the operators and parentheses.
+
+            
+        }
+
+
+    }
 }
